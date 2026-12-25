@@ -1,132 +1,37 @@
-# Java Learning Repository
+# Java Learning
 
-A structured collection of **32 Java programs** covering fundamentals, loops, patterns, methods, and problem-solving logic. Built as a pre-college foundation for competitive programming and interviews.
+Java programs I write while learning programming fundamentals, data structures and OOP. I'm a first-year B.Tech CSE (AIML) student, and this repo tracks what I have actually covered so far.
 
----
+## Topics
 
-## 📁 What's Included
+| Folder | Programs | Covers |
+|---|---|---|
+| [Loops](java-learning/Loops) | 5 | for / do-while loops, prime check, factorial, reversing a number |
+| [Patterns](java-learning/Loops/Patterns), [Pattern-2](java-learning/Loops/Pattern-2) | 13 | Nested loops: butterfly, diamond, Floyd's triangle, rhombus |
+| [Part-13](java-learning/Loops/Part-13) | 12 | Methods, overloading, binary/decimal conversion, primes in a range |
+| [Arrays-1](java-learning/Loops/Arrays-1), [Arrays-2](java-learning/Loops/Arrays-2) | 15 | Linear and binary search, subarrays, prefix sums, Kadane's algorithm, trapping rainwater |
+| [2D-Arrays](java-learning/Loops/2D-Arrays) | 5 | Spiral matrix, diagonal sum, search in a sorted matrix |
+| [Sorting](java-learning/Loops/Sorting) | 6 | Bubble, selection, insertion and counting sort |
+| [Strings](java-learning/Loops/Strings) | 9 | Palindrome, compression, shortest path, StringBuilder |
+| [Bitmanipulation](java-learning/Loops/Bitmanipulation) | 11 | Get / set / clear / update a bit, counting set bits, fast exponentiation |
+| [OOPS](java-learning/Loops/OOPS) | 8 | Constructors, deep copy, access modifiers, types of inheritance |
 
-### Loops (5 programs)
-Core loop concepts - ForLoop, DoWhileLoop, PrimeOrNot, FactorialNumber, ReverseOfNumber
+## Some programs to start with
 
-### Patterns (4 programs)
-Nested loop patterns - CharacterPattern, HalfPyramid, InvertedStar, NestedLoops
+- [Trapping rainwater](java-learning/Loops/Arrays-2/Trappedrainwater.java): left-max and right-max arrays, O(n) time
+- [Kadane's algorithm](java-learning/Loops/Arrays-2/Kadanes.java): maximum subarray sum
+- [Spiral matrix](java-learning/Loops/2D-Arrays/Spiralmatrix.java): printing a matrix layer by layer
 
-### Part-13 (13 programs)
-Methods, functions, and logic problems - BinarytoDecimal, Binomial, Palindrome, PrimeRange, SumofDigits, Swap, MethodOverloading, and more
+## Run a program
 
-### Pattern-2 (9 programs)
-Advanced patterns - Butterfly, Diamond, Floyd, HollowRectangle, HollowRhombus, Rhombus, BinaryTriangle, Expo, InvertedRotatedPyramid
+You need JDK 11 or newer.
 
-### Pattern-1 (1 program)
-Standalone pattern file
-
----
-
-## 🎯 Why This Repository?
-
-This repo solves common interview questions:
-- ✅ "Check if a number is prime"
-- ✅ "Reverse a number"
-- ✅ "Print pattern of size N"
-- ✅ "Sum of digits"
-- ✅ "Palindrome check"
-- ✅ "Binary to decimal conversion"
-- ✅ "Method overloading"
-
----
-
-## 📊 Quick Stats
-
-| Metric | Value |
-|--------|-------|
-| **Total Programs** | 32 |
-| **Folders** | 4 (+ 1 standalone) |
-| **Topics** | Loops, Patterns, Methods, Logic |
-| **Interview Questions Covered** | 20+ |
-| **Code Lines** | 1500+ |
-| **Difficulty** | Beginner to Intermediate |
-| **Study Time** | 3-4 weeks |
-
----
-
-## 🚀 How to Use
-
-Clone and practice:
 ```bash
 git clone https://github.com/PrinceShakya-git/java-learning.git
 cd java-learning
-javac Loops/ForLoop.java
-java Loops.ForLoop
+java java-learning/Loops/Arrays-2/Trappedrainwater.java
 ```
 
-Each program includes comments and examples.
+## Connect
 
----
-
-## 📚 Learning Path
-
-| Week | Focus | Programs |
-|------|-------|----------|
-| 1 | Loops Foundation | Loops/ (5 programs) |
-| 2 | Nested Loops & Patterns | Patterns/ (4 programs) |
-| 3-4 | Methods & Logic | Part-13/ (13 programs) |
-| 5 | Advanced Patterns | Pattern-2/ (9 programs) |
-
----
-
-## 💼 Career Impact
-
-This foundation helps with:
-- **DSA Interviews** - Master fundamental concepts
-- **FAANG Companies** - Common interview patterns
-- **Competitive Programming** - Build problem-solving skills
-- **First Tech Job** - Strong technical foundation
-
-**Target:** ₹60-80L+ as fresher ML Engineer → ₹1Cr+ as Principal Engineer by 2033
-
----
-
-## 🔧 Requirements
-
-- JDK 8 or higher
-- Any Java IDE (VS Code, IntelliJ, NetBeans)
-- Git
-
----
-
-## 📖 What You'll Master
-
-✅ Loop control and iteration  
-✅ Nested loops and pattern printing  
-✅ Method design and overloading  
-✅ Problem-solving logic  
-✅ Number system conversions  
-✅ Algorithm thinking  
-
----
-
-## 🎓 Best For
-
-- College freshers preparing for placements
-- Self-taught learners building DSA foundation
-- Anyone preparing for competitive programming
-- Interview preparation
-- MAANG company applications
-
----
-
-## 🔗 Connect
-
-**GitHub:** [@PrinceShakya-git](https://github.com/PrinceShakya-git)  
-**LinkedIn:** [prince-shakya27](https://linkedin.com/in/prince-shakya27)
-
----
-
-## 📌 Key Insight
-
-> Strong fundamentals in Java DSA open doors to FAANG companies and six-figure salaries. This repository builds exactly that.
-
----
-**Master these 32 programs → Crack interviews → Land your dream tech job** 🚀
-
+[LinkedIn](https://www.linkedin.com/in/prince-shakya27)
