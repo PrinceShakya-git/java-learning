@@ -8,7 +8,7 @@ import java.util.*;
 // }
 
 
-
+public class SyntaxParam {
 public static int calculateSUM(int num1 , int num2){    // Paramaters Or Formal Parametrs
         int sum = num1 + num2; 
         return sum;
@@ -21,3 +21,4 @@ public static int calculateSUM(int num1 , int num2){    // Paramaters Or Formal 
         int sum = calculateSUM( a , b );              // Arguments Or Actual Parameters
         System.out.println("Your Sum Is:" + sum);
     }
+}
