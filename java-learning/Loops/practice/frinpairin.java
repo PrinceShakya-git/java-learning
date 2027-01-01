@@ -8,7 +8,7 @@ public class frinpairin{
         int sinfnm1 = friendspairin(n-1);
         //pair
         int pairfnm2 = friendspairin(n-2);
-        int totpair = (n-1) * friendspairin(n-2);
+        int totpair = (n-1) * pairfnm2;
         int totalwayss = sinfnm1 + totpair;
         return totalwayss;
     }
