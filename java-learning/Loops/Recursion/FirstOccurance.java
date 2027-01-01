@@ -15,7 +15,7 @@ public class FirstOccurance {
         System.out.println("Enter Key : ");
         int key = sc.nextInt();
         int Index = FirOcc(arr , key , 0);
-        if(Index != 0){
+        if(Index != -1){
             System.out.println("Key Found At: " + Index);
         }else{
             System.out.println("Key not Found");
