@@ -1,8 +1,8 @@
 import java.util.*;
 public class Sumofn {
     public static int sum(int n){
-        if(n==1){
-            return 1;
+        if(n<=0){
+            return 0;
         }
         int sumn = sum(n-1);
         int s = n + sumn;
