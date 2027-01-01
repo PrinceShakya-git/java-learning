@@ -15,7 +15,7 @@ Java programs I write while learning data structures, algorithms and OOP. I add 
 | [Strings](java-learning/Loops/Strings) | Palindrome, compression, shortest path, StringBuilder |
 | [Bitmanipulation](java-learning/Loops/Bitmanipulation) | Get / set / clear / update a bit, counting set bits, fast exponentiation |
 | [OOPS](java-learning/Loops/OOPS) | Constructors, deep copy, inheritance, polymorphism, abstract classes, interfaces |
-| [Recursion](java-learning/Loops/Recursion) | Factorial, Fibonacci, checking if an array is sorted |
+| [Recursion](java-learning/Loops/Recursion) | Factorial, Fibonacci, checking if an array is sorted, first / last occurrence, fast power, tiling problem, removing duplicates, binary strings |
 
 ## Some programs to start with
 
