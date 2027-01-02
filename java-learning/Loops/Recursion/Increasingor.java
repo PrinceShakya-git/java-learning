@@ -1,8 +1,7 @@
 import java.util.*;
 public class Increasingor {
     public static void printInc(int n){
-        if(n == 1){
-            System.out.println(n + " ");
+        if(n <= 0){
             return ;
         }
         printInc(n-1);
