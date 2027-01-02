@@ -6,10 +6,10 @@ public class RemoveDuplicate {
            return;
         }
         char Currchar = str.charAt(idx);
-        if(map[Currchar - 'a'] == true){
+        if(map[Currchar] == true){
             DuplicateString(str , idx+1 , newstr , map);
         }else{
-            map[Currchar - 'a'] = true;
+            map[Currchar] = true;
             DuplicateString(str , idx+1 , newstr.append(Currchar) , map);
         }
     }
@@ -17,6 +17,6 @@ public class RemoveDuplicate {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter your Input : ");
         String str = sc.nextLine();
-        DuplicateString(str , 0 , new StringBuilder("") , new boolean[26]);
+        DuplicateString(str , 0 , new StringBuilder("") , new boolean[256]);
     }
 }
