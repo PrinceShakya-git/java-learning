@@ -1,11 +1,11 @@
 import java.util.*;
 public class OptimizedXtoPowN {
-    public static int Optimizedpower(int x , int n){
+    public static long Optimizedpower(int x , int n){
         if( n == 0){
             return 1;
         }
-        int halfpower = Optimizedpower(x ,n/2);
-        int halfpowerSQ = halfpower * halfpower;
+        long halfpower = Optimizedpower(x ,n/2);
+        long halfpowerSQ = halfpower * halfpower;
 
         //if n is Odd
         if( n % 2 != 0){
